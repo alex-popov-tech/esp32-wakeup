@@ -192,6 +192,18 @@ src/ota.{h,cpp}           updates over Wi-Fi
 src/log.{h,cpp}           serial log with history
 case/                     printable case
 docs/ir-codes.md          LG codes
+LICENSE, NOTICE           licences, see below
 ```
 
 Built on [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI), [ESP32Encoder](https://github.com/madhephaestus/ESP32Encoder), [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266), [ESP32-BLE-Keyboard](https://github.com/T-vK/ESP32-BLE-Keyboard) and [NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino).
+
+## Licence
+
+Free for any noncommercial use: build it, change it, share it. For commercial use, ask first.
+
+| What | Licence |
+|---|---|
+| Firmware | [PolyForm Noncommercial 1.0.0](LICENSE) |
+| Case models, pictures, documentation | [CC BY-NC 4.0](case/LICENSE) |
+
+Nothing here may be used to train AI models or to build datasets for that. Details are in [`NOTICE`](NOTICE).

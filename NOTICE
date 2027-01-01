@@ -1,0 +1,21 @@
+Presence Wake Node
+https://github.com/alex-popov-tech/esp32-wakeup
+
+Required Notice: Copyright (c) 2026-2027 Oleksandr Popov (https://github.com/alex-popov-tech)
+
+What is licensed how
+--------------------
+Firmware (src/, include/, platformio.ini, ota_password.py):
+    PolyForm Noncommercial License 1.0.0, see LICENSE
+Case models (case/*.3mf), pictures (docs/img/) and documentation:
+    Creative Commons Attribution-NonCommercial 4.0 International, see case/LICENSE
+
+Noncommercial use of any kind is welcome: build it, change it, share it.
+For commercial use, ask first.
+
+No AI training
+--------------
+As an additional condition on everything in this repository: it may not be used
+to train, fine-tune or evaluate machine-learning or AI models, or to build
+datasets for that purpose. The author reserves these rights, including the
+reservation for text and data mining under Article 4(3) of Directive (EU) 2019/790.
