@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+include/secrets.h
+CLAUDE.md
+.DS_Store
