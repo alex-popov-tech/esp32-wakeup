@@ -18,8 +18,8 @@
 #define LOG_RAW_PRESENCE       1
 
 // Presence must stay low this long before the room counts as EMPTY.
-// 6 min, so stepping out briefly doesn't re-trigger.
-#define ABSENCE_TIMEOUT_MS     (6UL * 60 * 1000)
+// 10 min, so stepping out briefly doesn't re-trigger.
+#define ABSENCE_TIMEOUT_MS     (10UL * 60 * 1000)
 
 // ---------- Wake sequence ----------
 #define TV_BOOT_DELAY_MS       4000UL

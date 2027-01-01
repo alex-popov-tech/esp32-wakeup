@@ -27,10 +27,10 @@ My MacBook sits closed on its charger and uses the TV as its display. Starting w
 
 ```
 EMPTY ──( radar high for 1 s )──▶ PRESENT ──▶ wake, if inside the time window
-PRESENT ──( radar low for 6 min )──▶ EMPTY
+PRESENT ──( radar low for 10 min )──▶ EMPTY
 ```
 
-The room has to be empty for six minutes before it can trigger again, so stepping out for a coffee doesn't restart anything.
+The room has to be empty for ten minutes before it can trigger again, so stepping out for a coffee doesn't restart anything.
 
 | At | Step |
 |---|---|
@@ -136,7 +136,7 @@ Everything lives in [`include/config.h`](include/config.h).
 | `WINDOW_START_MIN` / `WINDOW_END_MIN` | 09:00 / 00:00 | Hours in which presence triggers a wake. May cross midnight |
 | `TZ_INFO` | Europe/Kyiv | POSIX time zone string |
 | `PRESENCE_DEBOUNCE_MS` | 1 s | Radar must report someone this long |
-| `ABSENCE_TIMEOUT_MS` | 6 min | Radar must report nobody this long |
+| `ABSENCE_TIMEOUT_MS` | 10 min | Radar must report nobody this long |
 | `TV_BOOT_DELAY_MS` | 4 s | Pause between power on and the input command |
 | `MAC_KEY_REPEATS` | 5 | Shift taps sent to the Mac |
 | `SCREEN_ANIM_GAP_MIN_S` / `MAX_S` | 40 / 110 s | Pause between random animations |
